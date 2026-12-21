@@ -1,32 +1,50 @@
-# Kingdoms of the Dump 1.1.11 · 简体中文试玩补丁 r13
+# 垃圾王国（Kingdoms of the Dump） 1.1.11 · 简体中文试玩补丁 r13
 
-想带着达斯汀去垃圾王国冒险的朋友，可以试试这个版本。汉化覆盖剧情、支线、菜单、道具与战斗。这次合入了重建任务和信件等对白修订。
+**[下载中文补丁 ZIP](https://github.com/TianGetsuKin/kingdoms-of-the-dump-zh/releases/download/r13/Kingdoms_of_the_Dump_zh_Build26765917_r13.zip)**　[Steam Windows 版](https://store.steampowered.com/app/2159270/) · 1.1.11 · Build 26765917 · 汉化 r13
 
-请下载下表里的 ZIP。适用 Steam Windows 版，安装前请在游戏的「属性 → 更新」里核对 Build ID。
+**装好后请从 Steam 库点“开始游戏”。** 本机直接双击游戏程序时，原版和汉化版都曾闪退。
 
-| 游戏 | Steam Build | 中文补丁 |
-| --- | --- | --- |
-| [Kingdoms of the Dump](https://store.steampowered.com/app/2159270/) | 26765917 | [下载 ZIP](https://github.com/TianGetsuKin/kingdoms-of-the-dump-zh/releases/download/r13/Kingdoms_of_the_Dump_zh_Build26765917_r13.zip) |
+主线、支线、菜单、道具和战斗已译。这版调整了重建任务和信件对白。人名暂用当前译法，欢迎提建议。
 
-### 怎么安装
+## 怎么安装
 
-1. 先退出游戏。右键 Steam 库里的游戏，选「管理 → 浏览本地文件」。
-2. 请先备份存档，预留 3 GB。若装过其他补丁，请先还原原版。
-3. 解压 ZIP，把「覆盖到游戏目录」里的两个文件放在游戏主程序旁边。双击 **SteamLocale-26765917.exe**，按提示确认安装。
-4. 看到完成提示后从 Steam 启动。中文显示在原先的英文位置。
+请下载上面的 ZIP，跳过 Source code。备份请放在游戏目录外。
 
-游戏把资源打包进了主程序，下载包只带汉化差分、离线工具和说明。工具会核对原版、保留备份，在本地生成中文文件。源码也在 ZIP 中。
+1. 退出游戏，备份存档。在 Steam 库右键游戏，点「属性 → 更新」核对 Build ID。
+2. 选「管理 → 浏览本地文件」，打开能看到 `kingdoms_of_the_dump.exe` 的目录。先备份这个文件，建议预留 3 GB。
+3. 解压 ZIP，把「覆盖到游戏目录」里的两个文件一起复制到这里。
+4. 双击 `SteamLocale-26765917.exe`，核对提示后确认安装。等工具提示完成。
+5. 从 Steam 库点「开始游戏」。原先的 English 选项对应中文，进入菜单即可确认。
 
-### 试玩前请看
+## 常见问题
 
-角色名暂用目前的译法，欢迎告诉我们哪个名字更贴切。部分背景报纸、书脊等装饰文字仍是原图。装备页和较长的技能说明还请留意是否有裁切。
+**点游戏程序后闪退怎么办？**  
+请从 Steam 库启动。如果还进不去，用安装工具还原，先检查原版能否启动。
 
-这是玩家制作的免费补丁，翻译和校对有 AI 参与。已核对归档内容并在隔离副本里试过安装和还原。本次没有在 Windows 或 Steam Deck 上实机通关，长句换行、菜单显示和实际触发还需要大家帮忙看看。
+**能接着玩旧存档吗？**  
+已用旧档进入地图并打开技能页。先备份，再另存到空栏位。
 
-遇到错译、卡关或显示不全，欢迎[在这里反馈](https://github.com/TianGetsuKin/kingdoms-of-the-dump-zh/issues)。带上游戏名、版本和出问题的画面，能更快找到原句。
+**装过旧补丁，或游戏更新了怎么办？**  
+游戏版本没变，先还原旧补丁再装。游戏已更新，请移走补丁新增文件，用 Steam 验证游戏文件完整性。Build 不同请等适配，别把旧备份盖回去。
 
-### 想换回原版
+**怎么还原？**  
+退出游戏，再次运行 `SteamLocale-26765917.exe`，确认还原。恢复后可按「先读我.txt」移走工具、`.delta` 文件和自动生成的 `.bak` 备份。
 
-退出游戏，再次双击 **SteamLocale-26765917.exe**，确认还原。如果游戏已更新，直接用 Steam 验证完整性，保留新版文件。备份和补丁文件名见包内「先读我.txt」。
+**有错译或文字显示不全？**  
+欢迎[在这里反馈](https://github.com/TianGetsuKin/kingdoms-of-the-dump-zh/issues)。请附上游戏版本、出问题的地点或菜单，最好带一张截图。
 
-[文件校验值](https://github.com/TianGetsuKin/kingdoms-of-the-dump-zh/releases/download/r13/SHA256SUMS.txt)
+## 实测和已知问题
+
+- 从 Steam 启动并读入旧档，检查地图、背包和技能说明。
+
+部分报纸、书脊等背景文字保留英文。
+
+2026 年 12 月 21 日在 Windows 上完成以上抽测。尚未通关，也未测试 Steam Deck。
+
+### 相关官方公告
+
+[One year anniversary! (And a small hotfix shhhh)](https://store.steampowered.com/news/app/2159270/view/562547437198116549)（2026-11-18）
+
+游戏显示 1.1.11，周年公告正文写作 v1.11。请按游戏画面和 Build 核对。
+
+免费同人汉化，翻译与校对有 AI 参与。字体许可随包附上。　[文件校验值](https://github.com/TianGetsuKin/kingdoms-of-the-dump-zh/releases/download/r13/SHA256SUMS.txt)
